@@ -14,7 +14,7 @@ An end-to-end Machine Learning project that uses a Convolutional Neural Network 
 ---
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/brain_tumor_project.git](https://github.com/YOUR_USERNAME/brain_tumor_project.git)
+   git clone [https://github.com/JeevikaH22/brain_tumor_project.git](https://github.com/JeevikaH22/brain_tumor_project.git)
    cd brain_tumor_project
    ```
    ---
