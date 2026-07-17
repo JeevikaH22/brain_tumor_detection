@@ -8,7 +8,7 @@ An end-to-end Machine Learning project that uses a Convolutional Neural Network 
 
 * **Deep Learning:** PyTorch (Model trained and saved as `brain_tumor_cnn.pth`)
 * **Analysis & Training:** Jupyter Notebook (`model.ipynb`)
-* **Web Framework:** Flask / Python (`app.py` & `templates/index.html`)
+* **Web Framework:** streamlit / Python (`app.py`)
 * **Deployment:** Docker
 
 ---
